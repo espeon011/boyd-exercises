@@ -76,6 +76,21 @@
   )
 }
 
+// 「解答」「補足」などのラベルで始まるブロック.
+#let labeled-block(kind, title, body) = context {
+  let content = [#strong(title): #body]
+  if target() == "html" {
+    // 段落区切りがないと div 内のインライン要素が <p> にまとめられないため末尾に parbreak を置く
+    html.elem("div", attrs: (class: kind), content + parbreak())
+  } else {
+    block(width: 100%, content)
+  }
+}
+
+#let proof(title: [解答], body) = labeled-block("proof", title, body)
+#let remark(title: [補足], body) = labeled-block("remark", title, body)
+#let lemma(title: [補題], body) = labeled-block("lemma", title, body)
+
 // 進捗バー 1 行分.
 #let progress-row(name, solved, total) = context {
   let ratio = if total > 0 { solved / total } else { 0.0 }

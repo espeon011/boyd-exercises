@@ -1,4 +1,4 @@
-#import "../../lib.typ": ex
+#import "../../lib.typ": ex, proof
 
 #let dom = math.op("dom")
 
@@ -15,10 +15,12 @@
   _Hint._ For each $s$, $f(s x)$ is convex in $x$, so $integral_0^1 f(s x) d s$ is convex.
 ]
 
-*解答*: $g(x, s) = f(s x)$ と定めると $section$3.2.2 より $g$ は $x$ について凸.
-このとき $section$3.2.1 より
-$
-  F(x) = 1 / x integral_0^x f(t) d t = integral_0^1 g(x, s) d s
-$
-は凸.
-$qed$
+#proof[
+  $g(x, s) = f(s x)$ と定めると $section$3.2.2 より $g$ は $x$ について凸.
+  このとき $section$3.2.1 より
+  $
+    F(x) = 1 / x integral_0^x f(t) d t = integral_0^1 g(x, s) d s
+  $
+  は凸.
+  $qed$
+]
