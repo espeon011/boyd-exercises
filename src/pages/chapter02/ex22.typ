@@ -2,7 +2,7 @@
 
 #let conv = math.op("conv")
 
-== Exercise 2.22 <ex-2-22>
+== Exercise 2.22
 
 #ex[
   Finish the proof of the separating hyperplane theorem in §2.5.1:

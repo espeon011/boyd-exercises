@@ -3,7 +3,7 @@
 #let dom = math.op("dom")
 #let epi = math.op("epi")
 
-== Exercise 3.6 (Functions and epigraphs) <ex-3-6>
+== Exercise 3.6 (Functions and epigraphs)
 
 #ex[
   When is the epigraph of a function a halfspace?

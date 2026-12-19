@@ -3,7 +3,7 @@
 #let conv = math.op("conv")
 #let dom = math.op("dom")
 
-== Exercise 2.17 (Image of polyhedral sets under perspective function) <ex-2-17>
+== Exercise 2.17 (Image of polyhedral sets under perspective function)
 
 #ex[
   In this problem we study the image of hyperplanes, halfspaces, and polyhedra
