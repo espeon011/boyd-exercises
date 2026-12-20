@@ -1,5 +1,6 @@
-#import "../compat.typ": rich-heading
+#import "../compat.typ": exercise-link, rich-heading
 #show: rich-heading
+#show: exercise-link
 #set cite(style: "alphanumeric")
 
 #title[Chapter 2: Convex sets] #cite(<BV04>, form: none)

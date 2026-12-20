@@ -30,6 +30,8 @@
       set text(font: ("New Computer Modern", "Harano Aji Mincho"))
       it
     }
+    // "Exercise N.M" の見出し (level 3) は自前で番号を持つので自動の番号を付けない
+    show heading.where(level: 3): set heading(numbering: none)
     new-hamber.paged-renderer(
       tree,
       title: "Convex Optimization\n演習問題解答",
