@@ -67,8 +67,6 @@
     stroke: (left: 2pt + rgb("#f97316")),
     {
       text(lang: "en")[#text(fill: rgb("#f97316"), size: 1.3em, weight: "bold")[“]#body]
-      // linebreak()
-      // text(size: 0.82em, fill: luma(55%), lang: "en")[— Boyd and Vandenberghe, _Convex Optimization_]
       block(below: 0em, width: 100%, align(right, text(size: 0.82em, fill: luma(55%), lang: "en")[
         — Boyd and Vandenberghe, _Convex Optimization_
       ]))

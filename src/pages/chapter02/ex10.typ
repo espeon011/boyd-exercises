@@ -15,7 +15,7 @@
     ],
     [
       Show that the intersection of $C$ and the hyperplane defined by $g^T x + h = 0$
-      (where $g eq.not 0$) is convex if $A + lambda g g^T succ.eq 0$ for some $lambda in RR$.
+      (where $g != 0$) is convex if $A + lambda g g^T succ.eq 0$ for some $lambda in RR$.
     ],
   )
 

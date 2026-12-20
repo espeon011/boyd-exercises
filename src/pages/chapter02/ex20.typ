@@ -12,7 +12,7 @@
   $
   if and only if there exists no $lambda$ with
   $
-    A^T lambda succ.eq 0, quad A^T lambda eq.not 0, quad b^T lambda <= 0.
+    A^T lambda succ.eq 0, quad A^T lambda != 0, quad b^T lambda <= 0.
   $
   _Hint._ First prove the following fact from linear algebra: $c^T x = d$ for all
   $x$ satisfying $A x = b$ if and only if there is a vector $lambda$ such that
@@ -25,17 +25,17 @@
     forall x in RR^n, A x = b => c^T x = d quad <==> quad exists lambda in RR^m, c = A^T lambda, d = b^T lambda.
   $
 
-  ($arrow.b.double$): 対偶を示す. $lambda in RR^m$ が存在して $A^T lambda succ.eq 0$, $A^T lambda eq.not 0$, $b^T lambda <= 0$ が成り立つとする.
+  ($arrow.b.double$): 対偶を示す. $lambda in RR^m$ が存在して $A^T lambda succ.eq 0$, $A^T lambda != 0$, $b^T lambda <= 0$ が成り立つとする.
   背理法のため $A x = b$ かつ $x succ 0$ であるとする.
   このとき
   $
     lambda^T A x = lambda^T b
   $
-  だが $A^T lambda succ.eq 0$ かつ $A^T lambda eq.not 0$ かつ $x succ 0$ より左辺は正であり, $b^T lambda <= 0$ より右辺は非正である.
+  だが $A^T lambda succ.eq 0$ かつ $A^T lambda != 0$ かつ $x succ 0$ より左辺は正であり, $b^T lambda <= 0$ より右辺は非正である.
   これは矛盾である. 従って $A x = b$ と $x succ 0$ は両立しない.
 
   ($arrow.t.double$): 対偶を示す. ${x in RR^n mid(|) x succ 0}$ と ${x in RR^n mid(|) A x = b}$ が互いに素であるとする.
-  これらは両方凸であるから separating hyperplane theorem より $c in RR^n$ ($c eq.not 0$), $d in RR$ が存在し次が成り立つ:
+  これらは両方凸であるから separating hyperplane theorem より $c in RR^n$ ($c != 0$), $d in RR$ が存在し次が成り立つ:
   $
     c^T x & >= d quad "on" quad {x in RR^n mid(|) x succ 0} \
     c^T x & <= d quad "on" quad {x in RR^n mid(|) A x = b}
@@ -49,7 +49,7 @@
   $d' = c^T x_0$ とおく. $d' <= d$ に注意する.
   このとき Hint から $lambda in RR^m$ が存在して $c = A^T lambda$, $d' = b^T lambda$ となる.
   $c succ.eq 0$ より $A^T lambda succ.eq 0$.
-  $c eq.not 0$ より $A^T lambda eq.not 0$.
+  $c != 0$ より $A^T lambda != 0$.
   $d <= 0$ より $b^T lambda = d' <= d <= 0$ である. $qed$
 ]
 

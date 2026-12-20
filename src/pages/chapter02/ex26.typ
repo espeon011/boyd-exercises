@@ -14,10 +14,10 @@
 
 #proof[
   $C = D$ であれば $S_C = S_D$ であることは明らか.
-  $C eq.not D$ とし, $C without D eq.not nothing$ とする.
-  $D without C eq.not nothing$ である場合は $C$ と $D$ を入れ替えればよい.
+  $C != D$ とし, $C without D != nothing$ とする.
+  $D without C != nothing$ である場合は $C$ と $D$ を入れ替えればよい.
   $z in C without D$ を取る.
-  $section$2.5.1 Example 2.20 より ${z}$ と $D$ は超平面 $a^T x = b$ によって強分離することができる:
+  §2.5.1 Example 2.20 より ${z}$ と $D$ は超平面 $a^T x = b$ によって強分離することができる:
   $
     x in D ==> a^T x < b \
     a^T z > b
@@ -26,5 +26,5 @@
   $
     S_D (a) = sup {a^T x mid(|) x in D} <= b < a^T z <= sup {a^T x mid(|) x in C} = S_C (a).
   $
-  従って $S_C eq.not S_D$ である. $qed$
+  従って $S_C != S_D$ である. $qed$
 ]

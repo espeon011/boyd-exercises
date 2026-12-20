@@ -43,7 +43,7 @@
 ]
 
 #proof[
-  以下 $K eq.not nothing$ とする.
+  以下 $K != nothing$ とする.
   #alpha-enum(
     [
       $K = RR^2$ または $K = RR v$ ($exists v in RR^2$) または $K = {0}$ の場合を除けば $l in [0, 2 pi]$, $theta in [0, pi]$ を用いて
@@ -54,7 +54,7 @@
     ],
     [
       $K = RR^2$ の場合は $K^* = {0}$.
-      $K = RR v$ ($exists v in RR^2$) のときは $v$ と直交するベクトル $w eq.not 0$ を用いて $K^* = RR w$.
+      $K = RR v$ ($exists v in RR^2$) のときは $v$ と直交するベクトル $w != 0$ を用いて $K^* = RR w$.
       $K = {0}$ の場合は $K^* = RR^2$.
       それ以外の場合では $K$ を上記のように表したとして次のように書ける:
       $
@@ -112,7 +112,7 @@
       $K$ が pointed であることは $K = {0}$ であるか角度表記で表した上で $theta < pi$ と同値.
     ],
     [
-      $K$ は pointed として $K$ が内部を持つためには $K eq.not {0}$ かつ $theta > 0$ であることが必要十分.
+      $K$ は pointed として $K$ が内部を持つためには $K != {0}$ かつ $theta > 0$ であることが必要十分.
       従って $K$ が proper であることは角度表記した上で
       $
         0 < theta < pi

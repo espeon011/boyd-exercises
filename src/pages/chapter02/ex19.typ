@@ -18,7 +18,7 @@
 
   #alpha-enum(
     [
-      The halfspace $C = {y mid(|) g^T y <= h}$ (with $g eq.not 0$).
+      The halfspace $C = {y mid(|) g^T y <= h}$ (with $g != 0$).
     ],
     [
       The polyhedron $C = {y mid(|) G y prec.eq h}$.
@@ -62,7 +62,7 @@
         Q := mat(P^(- 1 / 2) A thick, P^(- 1 / 2) b; c^T, d)
       $
       を用いた affine 写像 $x |-> Q dot.c (x, 1)^T$ による second order cone ${(u, t) in RR^(n+1) mid(|) norm(u)_2 <= t}$ の逆像である.
-      また, 次のようにも書け, ($A^T P^(-1) A - c c^T eq.not 0$ でなければ) 開半空間と 2 次不等式の解集合の共通部分でもあるとわかる:
+      また, 次のようにも書け, ($A^T P^(-1) A - c c^T != 0$ でなければ) 開半空間と 2 次不等式の解集合の共通部分でもあるとわかる:
       $
         f^(-1)(C) = {x in RR^m mid(|) c^T x + d > 0, thick x^T (A^T P^(-1) A - c c^T) x + 2 (b^T P^(-1) A - d c^T) x + b^T P^(-1) b - d^2 <= 0}
       $

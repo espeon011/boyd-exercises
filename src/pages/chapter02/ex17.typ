@@ -53,10 +53,10 @@
     ],
     [
       $f = 0$ の場合全空間か空集合.
-      それ以外で $h = 0$ なら超平面, $h eq.not 0$ なら半空間となる.
-      - $f = 0$ のとき仮定より $g eq.not 0$ であり, 条件式は $t = hfrac(h, g)$ となるため $C = {(v, hfrac(h, g)) mid(|) v in RR^n}$ である.
+      それ以外で $h = 0$ なら超平面, $h != 0$ なら半空間となる.
+      - $f = 0$ のとき仮定より $g != 0$ であり, 条件式は $t = hfrac(h, g)$ となるため $C = {(v, hfrac(h, g)) mid(|) v in RR^n}$ である.
         $hfrac(h, g) > 0$ であれば $P(C) = RR^n$ であり, そうでなければ $C inter dom P = nothing$ であるため $P(C) = nothing$ である.
-        以下 $f eq.not 0$ とする.
+        以下 $f != 0$ とする.
       - $h = 0$ の場合, $C = {(v, t) mid(|) f^T v + g t = 0}$ となる.
         よって $w in P(C)$ は $f^T w + g = 0$ を満たす.
         逆に $f^T w + g = 0$ であるような $w$ に対して $(w, 1) in C$ かつ $P(w, 1) = w$ であるため
@@ -64,7 +64,7 @@
           P(C) = {w in RR^n mid(|) f^T w + g = 0}
         $
         である.
-      - $h eq.not 0$ の場合, $C$ の条件式は $t (f^T (hfrac(v, t)) + g) = h$ と書ける.
+      - $h != 0$ の場合, $C$ の条件式は $t (f^T (hfrac(v, t)) + g) = h$ と書ける.
         従って $f^T (hfrac(v, t)) + g$ と $h$ は同符号である.
         逆に $f^T w + g$ と $h$ が同符号であるとき, ある $t > 0$ が存在して $t (f^T w + g ) = h$ を満たす.
         このとき $(t w, t) in C$ かつ $P(t w, t) = w$ である.
@@ -77,7 +77,7 @@
     [
       $f = 0$ の場合全空間か空集合.
       それ以外で $h <= 0$ なら半空間, $h > 0$ なら全空間となる.
-      - $f = 0$ の場合, $g eq.not 0$ であり, $C = RR^n times {t in RR mid(|) g t <= h}$ となる.
+      - $f = 0$ の場合, $g != 0$ であり, $C = RR^n times {t in RR mid(|) g t <= h}$ となる.
         ${t in RR mid(|) g t <= h}$ が正の元を持てば $P(C) = RR^n$, 持たなければ $P(C) = nothing$ である.
         ${t in RR mid(|) g t <= h}$ が正の元を持たないのは $g > 0$ かつ $h <= 0$ のときのみである.
         従って
@@ -87,7 +87,7 @@
             nothing quad & ("if" g > 0 and h <= 0).
           )
         $
-        以下 $f eq.not 0$ とする.
+        以下 $f != 0$ とする.
       - $h = 0$ の場合, $C = {(v, t) mid(|) f^T (hfrac(v, t)) + g <= 0 }$ となる.
         よって $w in P(C)$ は $f^T w + g <= 0$ を満たす.
         逆に $w in RR^n$ が $f^T w + g <= 0$ を満たすとき, $(w, 1) in C$ かつ $P(w, 1) = w$  であるため

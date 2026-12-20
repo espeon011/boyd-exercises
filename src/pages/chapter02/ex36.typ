@@ -14,14 +14,14 @@
   matrix (for some points in $RR^k$, for some $k$)?
   A famous result answers this question: $D in SS^n$ is a Euclidean distance
   matrix if and only if $D_(i i) = 0$ and $x^T D x <= 0$ for all $x$ with
-  $bold(1)^T x = 0$. (See $section$8.3.3.)
+  $bold(1)^T x = 0$. (See §8.3.3.)
 
   Show that the set of Euclidean distance matrices is a convex cone.
 ]
 
 #proof[
   行列の内積を $chevron.l A, B chevron.r = tr (A^T B)$ と書く.
-  $section$8.3.3 より Euclidean distance matrix の全体を $K$ とおくと
+  §8.3.3 より Euclidean distance matrix の全体を $K$ とおくと
   $
     K & = {D in SS^n mid(|) forall i, thick D_(i i) = 0, thick forall x in RR^n " with " bold(1)^T x = 0, thick x^T D x <= 0} \
     & = {D in SS^n mid(|) forall i, thick D_(i i) = 0} inter {D in SS^n mid(|) forall x in RR^n " with " bold(1)^T x = 0, thick chevron.l - x x^T, D chevron.r >= 0}

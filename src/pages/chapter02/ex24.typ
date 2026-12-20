@@ -45,7 +45,7 @@
         a^T x = sum_(i = 1, dots, n \ hat(x)_i = 1) a_i x_i + sum_(i = 1, dots, n \ hat(x)_i = -1) a_i x_i <= sum_(i = 1, dots, n \ hat(x)_i = 1) a_i - sum_(i = 1, dots, n \ hat(x)_i = -1) a_i = a^T hat(x).
       $
       逆に $a$ が上記条件のうちどれかでも破っていれば $C$ は $a^T x <= a^T hat(x)$ が定義する半空間に含まれない.
-      実際, $-1 < hat(x)_i < 1$ であるような $i$ に対して $a_i eq.not 0$ であれば $hat(x)$ から $i$ 成分を $hat(x)_i + sign(a_i) epsilon$ で置き換えた $y$ は $a^T y > a^T hat(x)$ を満たす.
+      実際, $-1 < hat(x)_i < 1$ であるような $i$ に対して $a_i != 0$ であれば $hat(x)$ から $i$ 成分を $hat(x)_i + sign(a_i) epsilon$ で置き換えた $y$ は $a^T y > a^T hat(x)$ を満たす.
       $hat(x)_i = 1$ や $hat(x)_i = -1$ のときも同様. $qed$
     ],
   )

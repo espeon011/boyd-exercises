@@ -9,7 +9,7 @@
   $
     {x mid(|) a^T x <= b} subset.eq {x mid(|) hat(a)^T x <= hat(b)}
   $
-  (where $a eq.not 0$, $hat(a) eq.not 0$).
+  (where $a != 0$, $hat(a) != 0$).
   Also find the conditions under which the two halfspaces are equal.
 ]
 

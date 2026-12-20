@@ -7,7 +7,7 @@
 
 #ex[
   Prove the properties of (nonstrict and strict) generalized inequalities listed
-  in $section$2.4.1.
+  in §2.4.1.
 ]
 
 #proof[

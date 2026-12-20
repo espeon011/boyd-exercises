@@ -30,7 +30,7 @@
   である.
   このとき $f$ のグラフは $a$ を法線ベクトルとする超平面 ${v in RR^(n+1) mid(|) a^T v = b}$ に含まれる.
   $a$ の $n+1$ 成分は非零であるからこの超平面は affine 関数のグラフとなり, $dom f = RR^n$ であればそのエピグラフは半空間を定める.
-  また, $a_(n+1) eq.not 0$ であることからこの半空間は $forall x in RR^n$ に対して $(x, t)$ という形の元を要素に持つ.
+  また, $a_(n+1) != 0$ であることからこの半空間は $forall x in RR^n$ に対して $(x, t)$ という形の元を要素に持つ.
   従って $dom f$ は $RR^n$ でなければならない.
   逆に $f$ が $RR^n$ 全域で定義された affine 関数であれば明らかにそのエピグラフは半空間を定める.
 
@@ -68,7 +68,7 @@
     I_0 = {i mid(|) d_i = 0}, quad I_- = {i mid(|) d_i < 0}
   $
   多面体 $P subset.eq RR^n$ を ${x in RR^n mid(|) c_i^T x <= e_i thick (forall i in I_0)}$ と定める.
-  このとき $I_- eq.not nothing$ である (もし空なら $epi f = P times RR$ となって矛盾する).
+  このとき $I_- != nothing$ である (もし空なら $epi f = P times RR$ となって矛盾する).
   $i in I_-$ に対しては $d_i < 0$ であることから
   $
     epi f & = {(x, t) mid(|) x in P, quad t >= hfrac(e_i, d_i) - (hfrac(c_i, d_i))^T x thick (forall i in I_-)} \

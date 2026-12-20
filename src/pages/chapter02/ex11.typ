@@ -5,8 +5,8 @@
 #ex[
   Show that the hyperbolic set ${x in RR_+^2 mid(|) x_1 x_2 >= 1}$ is convex.
   As a generalization, show that ${x in RR_+^n mid(|) product_(i=1)^n x_i >= 1}$ is convex.
-  _Hint_. If $a, b >= 0$ and $0 <= theta <= 1$, then
-  $a^theta b^(1 - theta) <= theta a + (1 - theta) b$; see $section$3.1.9.
+  _Hint._ If $a, b >= 0$ and $0 <= theta <= 1$, then
+  $a^theta b^(1 - theta) <= theta a + (1 - theta) b$; see §3.1.9.
 ]
 
 #proof[

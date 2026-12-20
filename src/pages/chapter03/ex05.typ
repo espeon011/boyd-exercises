@@ -16,8 +16,8 @@
 ]
 
 #proof[
-  $g(x, s) = f(s x)$ と定めると $section$3.2.2 より $g$ は $x$ について凸.
-  このとき $section$3.2.1 より
+  $g(x, s) = f(s x)$ と定めると §3.2.2 より $g$ は $x$ について凸.
+  このとき §3.2.1 より
   $
     F(x) = 1 / x integral_0^x f(t) d t = integral_0^1 g(x, s) d s
   $

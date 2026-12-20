@@ -13,7 +13,7 @@
 
 #proof[
   $int K$ と $int tilde(K)$ は互いに素な非空凸集合であるため,
-  分離超平面定理からベクトル $y eq.not bold(0)$ と $b in RR$ が存在して
+  分離超平面定理からベクトル $y != bold(0)$ と $b in RR$ が存在して
   $
            x in int K & ==> y^T x >= b \
     x in int tilde(K) & ==> y^T x <= b

@@ -44,7 +44,7 @@
       The set of points whose distance to $a$ does not exceed a fixed fraction
       $theta$ of the distance to $b$, i.e., the set
       ${ x mid(|) norm(x - a)_2 <= theta norm(x - b)_2 }$.
-      You can assume $a eq.not b$ and $0 <= theta <= 1$.
+      You can assume $a != b$ and $0 <= theta <= 1$.
     ],
   )
 ]

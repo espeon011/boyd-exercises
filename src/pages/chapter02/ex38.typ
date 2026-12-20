@@ -34,7 +34,7 @@
   #alpha-enum(
     [
       $C$ の barrier cone を $B_C$ と書く.
-      $C$ が空なら $B_C = RR^n$ である. 以下 $C eq.not nothing$ とする.
+      $C$ が空なら $B_C = RR^n$ である. 以下 $C != nothing$ とする.
       $y in B_C$ とし, $alpha = sup_(x in C) y^T x$ とする.
       $lambda >= 0$ のとき任意の $x in C$ に対して
       $
@@ -81,7 +81,7 @@
       いま $y in B_C$ は任意であったから $z in B_C^*$ である.
       次に $z in B_C^*$ とし $z in R_C$ を示す.
       背理法のため, ある $x in C$ と $t >= 0$ が存在して $x - t z in.not C$ が成立したとする.
-      ここで $C$ は凸かつ閉であるから強分離定理よりある $c eq.not 0$ と $b in RR$ が存在して
+      ここで $C$ は凸かつ閉であるから強分離定理よりある $c != 0$ と $b in RR$ が存在して
       $
         c^T (x - t z) & > b \
                c^T x' & < b quad (forall x' in C)

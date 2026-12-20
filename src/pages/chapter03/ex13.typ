@@ -9,7 +9,7 @@
   Let $kl$ be the Kullback-Leibler divergence, as defined in (3.17).
   Prove the _information inequality_: $kl(u, v) >= 0$ for all $u, v in RR_(++)^n$.
   Also show that $kl(u, v) = 0$ if and only if $u = v$.
-  _Hint_. The Kullback-Leibler divergence can be expressed as
+  _Hint._ The Kullback-Leibler divergence can be expressed as
   $
     kl(u, v) = f(u) - f(v) - nabla f(v)^T (u - v),
   $

@@ -102,7 +102,7 @@
       このとき $z in B(y, q)$, $x in K$ に対して,
       $
              x = 0 & ==> x^T z && = 0 \
-        x eq.not 0 & ==> x^T z && = norm(x) (x / norm(x))^T (y + (z - y)) \
+        x != 0 & ==> x^T z && = norm(x) (x / norm(x))^T (y + (z - y)) \
                    &           && = norm(x) ((x / norm(x))^T y + (x / norm(x))^T (z - y)) \
                    &           && >= norm(x) (q - q) = 0
       $
@@ -113,7 +113,7 @@
       $x in int K$, $y, -y in K^*$ とする.
       このとき $x^T y >= 0$ かつ $x^T (-y) >= 0$ より $x^T y = 0$ である.
       $x in int K$ より $epsilon > 0$ が存在して $B(x, epsilon) subset.eq K$ となる.
-      ここで $y eq.not 0$ とすると $x - (hfrac(epsilon, norm(y))) y in K$ であり
+      ここで $y != 0$ とすると $x - (hfrac(epsilon, norm(y))) y in K$ であり
       $
         0 <= (x - (hfrac(epsilon, norm(y))) y)^T y = - epsilon norm(y) <= 0
       $
@@ -122,7 +122,7 @@
     ],
     [
       $K^(**) = cl K$ を示す.
-      また, $K = nothing$ のとき成立しないので $K eq.not nothing$ とする.
+      また, $K = nothing$ のとき成立しないので $K != nothing$ とする.
 
       ($subset.eq$): $x_0 in.not cl K$ とする.
       $cl K$ は閉凸集合であるから Example 2.20 より ${x_0}$ と $cl K$ を強分離する超平面 $a^T x + b = 0$ が存在する.
@@ -138,9 +138,9 @@
     ],
     [
       対偶を示す.
-      まず, 一般の凸集合 $C subset.eq RR^n$ について $int C eq.not nothing$ と $aff C = RR^n$ は同値であることに注意する.
+      まず, 一般の凸集合 $C subset.eq RR^n$ について $int C != nothing$ と $aff C = RR^n$ は同値であることに注意する.
       $int K^* = nothing$ とすると $aff K^*$ は $RR^n$ より真に小さい $0$ を含む affine 集合であるため,
-      $RR^n$ の低次元線形部分空間であり, 従ってある超平面 ${x mid(|) a^T x = 0}$ ($a eq.not 0$) に含まれる.
+      $RR^n$ の低次元線形部分空間であり, 従ってある超平面 ${x mid(|) a^T x = 0}$ ($a != 0$) に含まれる.
       このとき $a, -a in K^(**) = cl K$ であり, $cl K$ は pointed でない.
       $qed$
     ],

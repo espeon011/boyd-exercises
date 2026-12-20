@@ -26,7 +26,7 @@
 ]
 
 #proof[
-  $S = nothing$ の場合, $S_a$ も $S_(-a)$ も $nothing$ となる. 以下 $S eq.not nothing$ とする.
+  $S = nothing$ の場合, $S_a$ も $S_(-a)$ も $nothing$ となる. 以下 $S != nothing$ とする.
   #alpha-enum(
     [
       $v, w in S_a$ とし, $theta in [0, 1]$ とする.
