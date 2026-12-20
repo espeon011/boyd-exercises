@@ -2,16 +2,17 @@
 
 #let conv = math.op("conv")
 #let dom = math.op("dom")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.17 (Image of polyhedral sets under perspective function)
 
 #ex[
   In this problem we study the image of hyperplanes, halfspaces, and polyhedra
-  under the perspective function $P(x, t) = frac(x, t, style: "horizontal")$,
+  under the perspective function $P(x, t) = hfrac(x, t)$,
   with $dom P = RR^n times RR_"++"$.
   For each of the following sets $C$, give a simple description of
   $
-    P(C) = { frac(v, t, style: "horizontal") mid(|) (v, t) in C, t > 0 }.
+    P(C) = { hfrac(v, t) mid(|) (v, t) in C, t > 0 }.
   $
 
   #alpha-enum(
@@ -36,7 +37,7 @@
 #proof[
   #alpha-enum(
     [
-      $conv{ frac(v_1, t_1, style: "horizontal"), dots, frac(v_K, t_K, style: "horizontal")}$ になる.
+      $conv{ hfrac(v_1, t_1), dots, hfrac(v_K, t_K)}$ になる.
       これを $D$ とおく. \
       ($P(C) subset D$): $theta_1, dots, theta_K in [0, 1]$ かつ $theta_1 + dots.c + theta_K = 1$ とする.
       このとき
@@ -45,16 +46,16 @@
         = (sum_(i=1)^K theta_i v_i) / (sum_(i=1)^K theta_i t_i)
         = sum_(i=1)^K (theta_i t_i ) / (sum_(j=1)^K theta_j t_j) v_i / t_i.
       $
-      ここで $theta'_i = frac(theta_i t_i, (sum_(j=1)^K theta_j t_j), style: "horizontal")$ と定めると $theta'_i in [0, 1]$ かつ $sum_(i=1)^K theta'_i = 1$ を満たす.
+      ここで $theta'_i = hfrac(theta_i t_i, (sum_(j=1)^K theta_j t_j))$ と定めると $theta'_i in [0, 1]$ かつ $sum_(i=1)^K theta'_i = 1$ を満たす.
       従って $P(C)$ の元は $D$ の元である. \
       ($P(C) supset D$): perspective function は凸性を保つので $P(C)$ は凸である.
-      また, $frac(v_i, t_i, style: "horizontal") in P(C)$ であることと $conv$ の最小性より $D subset P(C)$ である.
+      また, $hfrac(v_i, t_i) in P(C)$ であることと $conv$ の最小性より $D subset P(C)$ である.
     ],
     [
       $f = 0$ の場合全空間か空集合.
       それ以外で $h = 0$ なら超平面, $h eq.not 0$ なら半空間となる.
-      - $f = 0$ のとき仮定より $g eq.not 0$ であり, 条件式は $t = frac(h, g, style: "horizontal")$ となるため $C = {(v, frac(h, g, style: "horizontal")) mid(|) v in RR^n}$ である.
-        $frac(h, g, style: "horizontal") > 0$ であれば $P(C) = RR^n$ であり, そうでなければ $C inter dom P = nothing$ であるため $P(C) = nothing$ である.
+      - $f = 0$ のとき仮定より $g eq.not 0$ であり, 条件式は $t = hfrac(h, g)$ となるため $C = {(v, hfrac(h, g)) mid(|) v in RR^n}$ である.
+        $hfrac(h, g) > 0$ であれば $P(C) = RR^n$ であり, そうでなければ $C inter dom P = nothing$ であるため $P(C) = nothing$ である.
         以下 $f eq.not 0$ とする.
       - $h = 0$ の場合, $C = {(v, t) mid(|) f^T v + g t = 0}$ となる.
         よって $w in P(C)$ は $f^T w + g = 0$ を満たす.
@@ -63,8 +64,8 @@
           P(C) = {w in RR^n mid(|) f^T w + g = 0}
         $
         である.
-      - $h eq.not 0$ の場合, $C$ の条件式は $t (f^T (frac(v, t, style: "horizontal")) + g) = h$ と書ける.
-        従って $f^T (frac(v, t, style: "horizontal")) + g$ と $h$ は同符号である.
+      - $h eq.not 0$ の場合, $C$ の条件式は $t (f^T (hfrac(v, t)) + g) = h$ と書ける.
+        従って $f^T (hfrac(v, t)) + g$ と $h$ は同符号である.
         逆に $f^T w + g$ と $h$ が同符号であるとき, ある $t > 0$ が存在して $t (f^T w + g ) = h$ を満たす.
         このとき $(t w, t) in C$ かつ $P(t w, t) = w$ である.
         従って
@@ -87,7 +88,7 @@
           )
         $
         以下 $f eq.not 0$ とする.
-      - $h = 0$ の場合, $C = {(v, t) mid(|) f^T (frac(v, t, style: "horizontal")) + g <= 0 }$ となる.
+      - $h = 0$ の場合, $C = {(v, t) mid(|) f^T (hfrac(v, t)) + g <= 0 }$ となる.
         よって $w in P(C)$ は $f^T w + g <= 0$ を満たす.
         逆に $w in RR^n$ が $f^T w + g <= 0$ を満たすとき, $(w, 1) in C$ かつ $P(w, 1) = w$  であるため
         $
@@ -101,7 +102,7 @@
           P(C) = RR^n
         $
         である.
-      - $h < 0$ の場合, $t (f^T (frac(v, t, style: "horizontal")) + g) <= h < 0$ より $f^T (frac(v, t, style: "horizontal")) + g < 0$ である.
+      - $h < 0$ の場合, $t (f^T (hfrac(v, t)) + g) <= h < 0$ より $f^T (hfrac(v, t)) + g < 0$ である.
         逆に $w in RR^n$ が $f^T w + g < 0$ を満たすとき $t > 0$ を十分大きく取れば $t (f^T w + g) <= h$ とできる.
         このとき $(t w, t)$ は $f^T (t w) + g t <= h$ を満たすので $C$ の元であり, $P(t w, t) = w$ であるから
         $

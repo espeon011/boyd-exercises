@@ -1,5 +1,7 @@
 #import "../../lib.typ": alpha-enum, cetz, ex, proof
 
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
+
 == Exercise 2.34 (The lexicographic cone and ordering)
 
 #ex[
@@ -29,7 +31,7 @@
   #alpha-enum(
     [
       $K_"lex"$ が錐であることは明らか.
-      $K_"lex" subset.eq RR^2$ 上の点列 ${(frac(1, i, style: "horizontal"), -1)^T}_i$ の収束先は $(0, -1)^T in.not K_"lex"$ であるから $K_"lex"$ は閉でなく,
+      $K_"lex" subset.eq RR^2$ 上の点列 ${(hfrac(1, i), -1)^T}_i$ の収束先は $(0, -1)^T in.not K_"lex"$ であるから $K_"lex"$ は閉でなく,
       従って proper cone ではない (それ以外の条件は満たす. つまり $K_"lex"$ は凸であり, 空でない内部を持ち, pointed である).
 
       $n = 1$ の場合は $K_"lex"$ は proper cone であり,

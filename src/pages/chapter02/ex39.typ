@@ -2,6 +2,7 @@
 
 #let int = math.op("int")
 #let cl = math.op("cl")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.39 (Separation of cones) <ex-2-39>
 
@@ -48,7 +49,7 @@
     w + v & = t x + (1 - t) z + (1 - t) (1 / (1 - t) v) \
           & = t x + (1 - t) (z + 1 / (1 - t) v)
   $
-  となり, $x in S$ と $z + frac(v, (1 - t), style: "horizontal") in B(z, epsilon) subset.eq S$ から $w + v in S$ である.
+  となり, $x in S$ と $z + hfrac(v, (1 - t)) in B(z, epsilon) subset.eq S$ から $w + v in S$ である.
   従って $B(w, (1 - t) epsilon) subset.eq S$ であり, $f_x (t)$ は $S$ の内点である.
   $t -> 1$ とすれば $f_x (t) -> x$ より $x in cl (int S)$ とわかる.
 ]

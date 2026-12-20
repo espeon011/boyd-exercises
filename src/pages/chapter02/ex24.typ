@@ -1,6 +1,7 @@
 #import "../../lib.typ": alpha-enum, ex, proof
 
 #let sign = math.op("sign")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.24 (Supporting hyperplanes)
 
@@ -26,9 +27,9 @@
       $
         {x in RR_+^2 mid(|) x_1 x_2 >= 1} = inter.big_(a in RR_(++)) {x in RR^2 mid(|) 1 / a x_1 + a x_2 >= 2}
       $
-      実際, $x$ を左辺の元とすると相加相乗平均の大小関係より任意の $a in RR_(++)$ に対して $(frac(1, a, style: "horizontal")) x_1 + a x_2 >= 2 sqrt(x_1 x_2) >= 2$ となり右辺の元であり,
+      実際, $x$ を左辺の元とすると相加相乗平均の大小関係より任意の $a in RR_(++)$ に対して $(hfrac(1, a)) x_1 + a x_2 >= 2 sqrt(x_1 x_2) >= 2$ となり右辺の元であり,
       $x$ を右辺の元としたとき $a$ を $0$ か $infinity$ に限りなく近づけることで $x$ の各成分は正であることがわかり,
-      $a = sqrt(frac(x_1, x_2, style: "horizontal"))$ とおけば $x_1 x_2 >= 1$ が成り立ち, 左辺の元であることがわかる.
+      $a = sqrt(hfrac(x_1, x_2))$ とおけば $x_1 x_2 >= 1$ が成り立ち, 左辺の元であることがわかる.
     ],
     [
       次の条件を満たす $a in RR^n without {0}$ を用いた ${x in RR^n mid(|) a^T x = a^T hat(x)}$ は全て支持超平面となる:

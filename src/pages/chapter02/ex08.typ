@@ -1,5 +1,7 @@
 #import "../../lib.typ": alpha-enum, ex, proof
 
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
+
 == Exercise 2.8
 
 #ex[
@@ -42,7 +44,7 @@
       この $S$ は単位球体 $B(0, 1)$ の全ての成分が非負の部分に等しい.
       これは $x in B(0, 1)$ と $x^T y <= 1, "for all" y "with" norm(y)_2 = 1$ が同値であることによる.
       実際, $x in B(0, 1)$ とすると任意の単位球面上のベクトル $y$ に対して $x^T y <= norm(x)_2 dot norm(y)_2 <= 1$ であるし,
-      $x in.not B(0, 1)$ とすると $y = frac(x, norm(x), style: "horizontal")$ に対して $x^T y = norm(x) > 1$ となる.
+      $x in.not B(0, 1)$ とすると $y = hfrac(x, norm(x))$ に対して $x^T y = norm(x) > 1$ となる.
       従って $S = {x in B(0, 1) mid(|) x succ.eq 0}$ となる. この集合は多面体ではない (証明略).
     ],
     [

@@ -3,6 +3,7 @@
 #let conv = math.op("conv")
 #let cl = math.op("cl")
 #let int = math.op("int")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.37 (Nonnegative polynomials and Hankel LMIs)
 
@@ -246,15 +247,15 @@
       確率変数列 ${u_n}_n$ を
       $
         P(u_n = t) = cases(
-          1 - frac(1, n^4, style: "horizontal") & "if" t = 0,
-          frac(1, (2n^4), style: "horizontal") & "if" t in {n, -n},
+          1 - hfrac(1, n^4) & "if" t = 0,
+          hfrac(1, (2n^4)) & "if" t in {n, -n},
           0 & "otherwise"
         )
       $
       と定める.
       このときモーメントベクトルは
       $
-        K_"mom" in.rev (1, EE u_n, EE u_n^2, EE u_n^3, EE u_n^4)^T = (1, 0, frac(1, n^2, style: "horizontal"), 0, 1)^T -> (1, 0, 0, 0, 1)^T
+        K_"mom" in.rev (1, EE u_n, EE u_n^2, EE u_n^3, EE u_n^4)^T = (1, 0, hfrac(1, n^2), 0, 1)^T -> (1, 0, 0, 0, 1)^T
       $
       となり, これが $z$ に収束する $K_"mom"$ 内の点列であるとわかる.
       $qed$

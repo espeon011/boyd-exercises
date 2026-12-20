@@ -1,6 +1,7 @@
 #import "../../lib.typ": ex, proof
 
 #let int = math.op("int")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.30 (Properties of generalized inequalities)
 
@@ -48,7 +49,7 @@
     従って $x - x in.not int K$ であり $x scripts(prec.not)_K x$ である.
   - *if $x scripts(prec)_K y$, then for $u$ and $v$ small enough, $x + u scripts(prec)_K y + v$*:
     $y - x in int K$ であることから十分小さい $epsilon > 0$ に対して $B(y - x, epsilon) subset.eq K$.
-    このとき任意の $u, v in int B(0, frac(epsilon, 2, style: "horizontal"))$ に対して
+    このとき任意の $u, v in int B(0, hfrac(epsilon, 2))$ に対して
     $
       norm(((y + v) - (x + u)) - (y - x)) = norm(v - u) <= norm(v) + norm(u) < epsilon
     $

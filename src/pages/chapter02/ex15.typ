@@ -3,6 +3,7 @@
 #let prob = math.op("prob")
 #let var = math.op("var")
 #let quartile = math.op("quartile")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.15 (Some sets of probability distributions)
 
@@ -72,7 +73,7 @@
       $n=2$, $a_1 = 0$, $a_2 = 1$ とすると $cal(P)$ はベルヌーイ分布の確率ベクトルがなす集合となる.
       このとき $var(x) = p_1 p_2$ である.
       $alpha = 0$ とすると $var(x) <= alpha$ を満たす $p$ は $(1, 0)^T$ と $(0, 1)^T$ のみである.
-      例えばその中点である $(frac(1, 2, style: "horizontal"), frac(1, 2, style: "horizontal"))^T$ の分散は $frac(1, 4, style: "horizontal")$ であるため, 条件を満たさない.
+      例えばその中点である $(hfrac(1, 2), hfrac(1, 2))^T$ の分散は $hfrac(1, 4)$ であるため, 条件を満たさない.
     ],
     [
       凸になる.

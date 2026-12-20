@@ -1,5 +1,7 @@
 #import "../../lib.typ": cetz, ex, proof
 
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
+
 == Exercise 2.7 (Voronoi description of halfspace) <ex-2-7>
 
 #ex[
@@ -18,8 +20,8 @@
     norm(x)_2^2 - 2 a^T x + norm(a)_2^2 & <= norm(x)_2^2 - 2 b^T x + norm(b)_2^2 \
                             (b - a)^T x & <= (norm(b)_2^2 - norm(a)_2^2) / 2
   $
-  従って $c = b - a$, $d = frac((norm(b)_2^2 - norm(a)_2^2), 2, style: "horizontal")$ とすれば ${x mid(|) norm(x - a)_2 <= norm(x - b)_2} = {x mid(|) c^T x <= d}$ である. \
-  図示すると次のようになる. ここで $m = frac((a + b), 2, style: "horizontal")$ である. $qed$
+  従って $c = b - a$, $d = hfrac((norm(b)_2^2 - norm(a)_2^2), 2)$ とすれば ${x mid(|) norm(x - a)_2 <= norm(x - b)_2} = {x mid(|) c^T x <= d}$ である. \
+  図示すると次のようになる. ここで $m = hfrac((a + b), 2)$ である. $qed$
 
   #let halfspace-figure = cetz.canvas(length: 1cm, {
     import cetz.draw: *

@@ -2,6 +2,7 @@
 
 #let conv = math.op("conv")
 #let cl = math.op("cl")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.35 (Copositive matrices)
 
@@ -25,8 +26,8 @@
       z^T (theta X + (1 - theta) Y) z = theta z^T X z + (1 - theta) z^T Y z >= 0
     $
     となり, $theta X + (1 - theta) Y in K$ である. 従って $K$ は凸である.
-  - (空でない内部を持つこと): $SS^n = RR^(frac(n(n+1), 2, style: "horizontal"))$ とみなせば,
-    $RR_(++)^(frac(n(n+1), 2, style: "horizontal")) subset.eq K$ であり, 従って $K$ は空でない内部を持つ.
+  - (空でない内部を持つこと): $SS^n = RR^(hfrac(n(n+1), 2))$ とみなせば,
+    $RR_(++)^(hfrac(n(n+1), 2)) subset.eq K$ であり, 従って $K$ は空でない内部を持つ.
   - (pointed であること): $X, -X in K$ とする. このとき任意の $z succ.eq 0$ に対して $z^T X z = 0$ となる.
     $X = (x_(i,j))_(i,j)$ と書く. $z$ として第 $i$ 成分のみが $1$ で他の成分が $0$ であるようなベクトルを取ることで
     $
@@ -86,7 +87,7 @@
   このとき ${lambda_k}_k$ は有界である. 実際, 非有界であるとすると正の無限大に発散する部分列 ${lambda_(k_l)}_l$ が取れるが,
   ${lambda_(k_l) s_(k_l)}_l$ が収束することと $S$ が閉であることから
   $
-    s_(k_l) = frac((lambda_(k_l) s_(k_l)), lambda_(k_l), style: "horizontal") -> 0 in S
+    s_(k_l) = hfrac((lambda_(k_l) s_(k_l)), lambda_(k_l)) -> 0 in S
   $
   となり矛盾する.
   ${lambda_k}_k$ は有界であり, ${s_k}_k$ はコンパクトな $S$ 内の点列であるから,

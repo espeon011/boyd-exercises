@@ -1,5 +1,7 @@
 #import "../../lib.typ": ex, proof
 
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
+
 == Exercise 2.36 (Euclidean distance matrices)
 
 #ex[
@@ -7,7 +9,7 @@
   $D_(i j) = norm(x_i - x_j)_2^2$ is called a _Euclidean distance matrix_.
   It satisfies some obvious properties such as $D_(i j) = D_(j i)$, $D_(i i) = 0$,
   $D_(i j) >= 0$, and (from the triangle inequality)
-  $D_(i k)^frac(1, 2, style: "horizontal") <= D_(i j)^frac(1, 2, style: "horizontal") + D_(j k)^frac(1, 2, style: "horizontal")$.
+  $D_(i k)^hfrac(1, 2) <= D_(i j)^hfrac(1, 2) + D_(j k)^hfrac(1, 2)$.
   We now pose the question: When is a matrix $D in SS^n$ a Euclidean distance
   matrix (for some points in $RR^k$, for some $k$)?
   A famous result answers this question: $D in SS^n$ is a Euclidean distance

@@ -4,6 +4,7 @@
 #let cl = math.op("cl")
 #let conv = math.op("conv")
 #let aff = math.op("aff")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.31 (Properties of dual cones)
 
@@ -74,7 +75,7 @@
       ($subset.eq$): まず, $z in K^*$ は任意の $x in cl K$ に対し $x^T z >= 0$ を満たす.
       実際, $x$ に収束する $K$ 上の点列 ${x_i}_i$ を取れば任意の $i$ に対して $x_i^T z >= 0$ であることから $x^T z >= 0$ である.
       $y in int K^*$ とする. このとき $epsilon > 0$ が存在して $v in B(0, epsilon) => y + v in K^*$ が成り立つ.
-      任意の $x in cl K without {0}$ に対し $v = -epsilon frac(x, norm(x), style: "horizontal") in B(0, epsilon)$ とすれば $y + v in K^*$ であり
+      任意の $x in cl K without {0}$ に対し $v = -epsilon hfrac(x, norm(x)) in B(0, epsilon)$ とすれば $y + v in K^*$ であり
       $
         x^T (y + v) & >= 0 \
               x^T y & >= epsilon norm(x) > 0
@@ -112,9 +113,9 @@
       $x in int K$, $y, -y in K^*$ とする.
       このとき $x^T y >= 0$ かつ $x^T (-y) >= 0$ より $x^T y = 0$ である.
       $x in int K$ より $epsilon > 0$ が存在して $B(x, epsilon) subset.eq K$ となる.
-      ここで $y eq.not 0$ とすると $x - (frac(epsilon, norm(y), style: "horizontal")) y in K$ であり
+      ここで $y eq.not 0$ とすると $x - (hfrac(epsilon, norm(y))) y in K$ であり
       $
-        0 <= (x - (frac(epsilon, norm(y), style: "horizontal")) y)^T y = - epsilon norm(y) <= 0
+        0 <= (x - (hfrac(epsilon, norm(y))) y)^T y = - epsilon norm(y) <= 0
       $
       となって $norm(y) = 0$ となり矛盾する. 従って $y = 0$ である.
       ゆえに $K^*$ は pointed である.

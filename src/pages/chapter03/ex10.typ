@@ -1,6 +1,7 @@
 #import "../../lib.typ": alpha-enum, ex, proof
 
 #let var = math.op("var")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 3.10 (An extension of Jensen's inequality)
 
@@ -22,11 +23,11 @@
   #alpha-enum[
     確率変数 $v$, $w$ を次の密度関数を持つように定める:
     $ p_v (x) = cases(
-      frac(1, 2, style: "horizontal") thick & "if" 1 <= abs(x) <= 2,
+      hfrac(1, 2) thick & "if" 1 <= abs(x) <= 2,
       0 thick & "other"
     ), quad
     p_w (x) = cases(
-      frac(1, (2 sqrt(6)), style: "horizontal") thick & "if" abs(x) <= sqrt(6),
+      hfrac(1, (2 sqrt(6))) thick & "if" abs(x) <= sqrt(6),
       0 thick & "other"
     ). $
     両方とも密度関数が偶関数であることから平均は 0 であり, 分散は $v$ の方が大きい:
@@ -48,7 +49,7 @@
     $ g(0) = EE f(x_0) = f(x_0) = f (EE [x_0 + t v]) <= EE f(x_0 + t v) = g(t) $
     となり, $t = 0$ のとき $g$ は最小値を取る.
     $0 <= s < t$ とする.
-    このとき $s = (frac((t - s), t, style: "horizontal")) 0 + (frac(s, t, style: "horizontal")) t$ であること から
+    このとき $s = (hfrac((t - s), t)) 0 + (hfrac(s, t)) t$ であること から
     $ g(s) = g((t-s)/t dot.c 0 + s/t dot.c t) <= (t-s)/t g(0) + s/t g(t) <= (t-s)/t g(t) + s/t g(t) = g(t) $
     を得る. 従って $g(t) = EE f(x_0 + t v)$ は $t$ について単調増加である. $qed$
   ]

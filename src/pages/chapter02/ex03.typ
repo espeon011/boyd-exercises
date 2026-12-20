@@ -1,10 +1,12 @@
 #import "../../lib.typ": ex, proof
 
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
+
 == Exercise 2.3 (Midpoint convexity)
 
 #ex[
   A set $C$ is *_midpoint convex_* if whenever two points $a, b$ are in $C$,
-  the average or midpoint $frac((a + b), 2, style: "horizontal")$ is in $C$.
+  the average or midpoint $hfrac((a + b), 2)$ is in $C$.
   Obviously a convex set is midpoint convex.
   It can be proved that under mild conditions midpoint convexity implies convexity.
   As a simple case prove that if $C$ is closed and midpoint convex, then $C$ is convex.
@@ -18,7 +20,7 @@
   $theta_"l"^((0)) = 0$, $theta_"r"^((0)) = 1$ とおくと $f(theta_"l"^((0))) = x_1 in C$, $f(theta_"r"^((0))) = x_2 in C$ である.
   $C$ は midpoint convex であるから $f$ の定義より
   $
-    f(frac((theta_"l"^((0)) + theta_"r"^((0))), 2, style: "horizontal")) = frac(( f(theta_"l"^((0))) + f(theta_"r"^((0))) ), 2, style: "horizontal") = frac(( x_1 + x_2 ), 2, style: "horizontal") in C
+    f(hfrac((theta_"l"^((0)) + theta_"r"^((0))), 2)) = hfrac(( f(theta_"l"^((0))) + f(theta_"r"^((0))) ), 2) = hfrac(( x_1 + x_2 ), 2) in C
   $
   である.
   $theta_"l"^((1))$, $theta_"r"^((1))$ を次のように定める.

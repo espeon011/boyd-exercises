@@ -1,6 +1,7 @@
 #import "../../lib.typ": ex, proof
 
 #let conv = math.op("conv")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 2.22
 
@@ -43,7 +44,7 @@
   - $conv F$ は閉集合であるからノルムが最小である点 $v_F in conv F$ が存在する.
   より $section$2.5.1 の結果から ${0}$ と $conv F$ を分離する超平面 ${x mid(|) a_F^T x = b_F}$ が存在する ($a_F eq.not 0$, $a_F^T 0 >= b_F$, $a_F^T w <= b_F thick (forall w in conv F)$).
   このとき $w in conv F$ に対して $a_F^T w <= 0$ である.
-  $hat(a)_F = frac(a_F, norm(a_F), style: "horizontal")$ とおけば $hat(a)_F in inter.big_(w in F) K_w$ である.
+  $hat(a)_F = hfrac(a_F, norm(a_F))$ とおけば $hat(a)_F in inter.big_(w in F) K_w$ である.
   $S^(n-1)$ はコンパクトであることから有限交叉性より
   $
     inter.big_(w in E) K_w eq.not nothing

@@ -2,6 +2,7 @@
 
 #let dom = math.op("dom")
 #let epi = math.op("epi")
+#let hfrac(a, b) = math.frac(a, b, style: "horizontal")
 
 == Exercise 3.6 (Functions and epigraphs)
 
@@ -44,7 +45,7 @@
   $a in dom f$ とする. このとき $RR_+ a subset.eq dom f$ であり,
   任意の $s_1, s_2 in RR_(++)$ に対して $(s_1 s_2 a, s_1 f(s_2 a)) in epi f$ であるから $f(s_1 s_2 a) <= s_1 f(s_2 a)$ であるが,
   $s_2 = 1$ とおくことで $f(s_1 a) <= s_1 f(a)$ を得,
-  $s_1 = frac(1, s_2, style: "horizontal")$ とおくことで $s_2 f(a) <= f(s_2 a)$ を得る.
+  $s_1 = hfrac(1, s_2)$ とおくことで $s_2 f(a) <= f(s_2 a)$ を得る.
   従って $s > 0$ に対して $f(s a) = s f(a)$ となり $RR_(++) a$ 上 $f$ は線形である.
   また, $bold(0) in epi f$ より $f(bold(0)) <= 0$ であるが,
   $f(bold(0)) < 0$ とすると $epi f$ が錐であることより任意の $c < 0$ に対して $(bold(0), c) in epi f$ となり $f(bold(0)) in RR$ に矛盾する.
@@ -70,13 +71,13 @@
   このとき $I_- eq.not nothing$ である (もし空なら $epi f = P times RR$ となって矛盾する).
   $i in I_-$ に対しては $d_i < 0$ であることから
   $
-    epi f & = {(x, t) mid(|) x in P, quad t >= frac(e_i, d_i, style: "horizontal") - (frac(c_i, d_i, style: "horizontal"))^T x thick (forall i in I_-)} \
-    & = {(x, t) mid(|) x in P, quad t >= max_(i in I_-) {frac(e_i, d_i, style: "horizontal") - (frac(c_i, d_i, style: "horizontal"))^T x} }
+    epi f & = {(x, t) mid(|) x in P, quad t >= hfrac(e_i, d_i) - (hfrac(c_i, d_i))^T x thick (forall i in I_-)} \
+    & = {(x, t) mid(|) x in P, quad t >= max_(i in I_-) {hfrac(e_i, d_i) - (hfrac(c_i, d_i))^T x} }
   $
   を得る.
   よって $dom f = P$ であり,
   $
-    f(x) = max_(i in I_-) {frac(e_i, d_i, style: "horizontal") - (frac(c_i, d_i, style: "horizontal"))^T x}
+    f(x) = max_(i in I_-) {hfrac(e_i, d_i) - (hfrac(c_i, d_i))^T x}
   $
   とわかる.
   逆にこのような関数のエピグラフは多面体になる.
