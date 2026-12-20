@@ -22,18 +22,24 @@
     [
       The set of points closer to a given point than a given set, i.e.,
 
-      $ { x mid(|) norm(x - x_0)_2 <= norm(x - y)_2 "for all" y in S } $
+      $
+        { x mid(|) norm(x - x_0)_2 <= norm(x - y)_2 "for all" y in S }
+      $
 
       where $S subset.eq RR^n$.
     ],
     [
       The set of points closer to one set than another, i.e.,
 
-      $ { x mid(|) dist(x, S) <= dist(x, T) }, $
+      $
+        { x mid(|) dist(x, S) <= dist(x, T) },
+      $
 
       where $S, T subset.eq RR^n$, and
 
-      $ dist(x, S) = inf { norm(x - z)_2 mid(|) z in S }. $
+      $
+        dist(x, S) = inf { norm(x - z)_2 mid(|) z in S }.
+      $
     ],
     [
       @HUL93[volume 1, page 93]

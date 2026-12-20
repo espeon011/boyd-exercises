@@ -5,7 +5,9 @@
 #ex[
   Let $C subset RR^n$ be the solution set of a quadratic inequality,
 
-  $ C = { x in RR^n mid(|) x^T A x + b^T x + c <= 0 }, $
+  $
+    C = { x in RR^n mid(|) x^T A x + b^T x + c <= 0 },
+  $
 
   with $A in SS^n$, $b in RR^n$, and $c in RR$.
 

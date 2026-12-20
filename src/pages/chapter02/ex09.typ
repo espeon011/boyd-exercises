@@ -8,7 +8,9 @@
   Let $x_0, dots, x_K in RR^n$ be distinct. Consider the set of points that are
   closer (in Euclidean norm) to $x_0$ than the other $x_i$, i.e.,
 
-  $ V = { x in RR^n mid(|) norm(x - x_0)_2 <= norm(x - x_i)_2, i = 1, dots, K }. $
+  $
+    V = { x in RR^n mid(|) norm(x - x_0)_2 <= norm(x - x_i)_2, i = 1, dots, K }.
+  $
 
   $V$ is called the Voronoi region around $x_0$ with respect to $x_1, dots, x_K$.
 
@@ -24,7 +26,9 @@
     [
       We can also consider the sets
 
-      $ V_k = { x in RR^n mid(|) norm(x - x_k)_2 <= norm(x - x_i)_2, i != k }. $
+      $
+        V_k = { x in RR^n mid(|) norm(x - x_k)_2 <= norm(x - x_i)_2, i != k }.
+      $
 
       The set $V_k$ consists of points in $RR^n$ for which the closest point in the
       set ${x_0, dots, x_K}$ is $x_k$. \
